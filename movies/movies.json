@@ -2,6 +2,27 @@
     "updated_at": "12-29-2020",
     "movies": [
         {
+            "title": "Ramayana: Rise of A Legend",
+            "imgURL": "https://m.media-amazon.com/images/M/MV5BYWE4NWVmZjItN2Y0ZC00YmMzLThhNWEtM2VkZjA3MmFlNjdmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+            "description": "Todo...",
+            "date": "2026-12-26T15:39:14.539642Z",
+            "type": "Movie"
+        },
+        {
+            "title": "Spider-Man: Brand New Day",
+            "imgURL": "https://i.ebayimg.com/images/g/ZyIAAeSwFcFqKswI/s-l1200.jpg",
+            "description": "Todo...",
+            "date": "2026-12-26T15:38:25.635353Z",
+            "type": "Movie"
+        },
+        {
+            "title": "WandaVision Season 1",
+            "imgURL": "https://m.media-amazon.com/images/M/MV5BYzMyMDcxZGEtMGMzMi00MTczLWI3Y2ItYWM5MTUwNzRmODQ1XkEyXkFqcGc@._V1_.jpg",
+            "description": "Todo...",
+            "date": "2026-12-05T13:51:31.569274Z",
+            "type": "Tv Show"
+        },
+        {
             "title": "Captain America: Brave New World",
             "imgURL": "https://m.media-amazon.com/images/M/MV5BZGZlZWMyZDUtNGMxYS00NmNhLTliNTgtZmYzNDg0NmJmNDRhXkEyXkFqcGc@._V1_.jpg",
             "description": "Todo...",
@@ -276,7 +297,7 @@
         },
         {
             "title": "Suits Season 4",
-            "imgURL": "https://tv-fanatic-res.cloudinary.com/iu/s--9JeMPmmS--/t_full/cs_srgb,f_auto,fl_strip_profile.lossy,q_auto:420/v1398731491/suits-season-4-poster.jpg",
+            "imgURL": "https://image.tmdb.org/t/p/original/uYatRS9fSyk6tEQ7FVBpAk33F85.jpg",
             "description": "Todo...",
             "date": "2023-06-05T05:35:07.322Z",
             "type": "Movie"
@@ -304,7 +325,7 @@
         },
         {
             "title": "YOU Season4 Part 1",
-            "imgURL": "https://i0.wp.com/www.nerdsandbeyond.com/wp-content/uploads/2022/12/Fi522I4VQAAeK9g.jpeg",
+            "imgURL": "https://i0.wp.com/joshatthemovies.com/wp-content/uploads/2023/02/You-S4.jpg?fit=800%2C1200&ssl=1",
             "description": "Todo...",
             "date": "2023-02-16T05:35:07.322Z",
             "type": "Tv Show"
@@ -339,7 +360,7 @@
         },
         {
             "title": "Shutter Island",
-            "imgURL": "https://www.whatsnewnetflix.com/wp-content/uploads/netflix/tt1130884-poster.jpg",
+            "imgURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNvOkg7GiattqZOe4KtAuXzQKuXPxtJDW0Rb97WVJVaeAIxfxWHY_6xfQ&s=10",
             "description": "Todo...",
             "date": "2022-12-27T05:35:07.322Z",
             "type": "Movie"
